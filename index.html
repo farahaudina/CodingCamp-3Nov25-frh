@@ -1,20 +1,161 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nara Company</title>
 
-    <link rel="stylesheet" href="css\style.css">
+  <!-- CSS External File Link -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Tailwind CSS CDN Link -->
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <header></header>
+<body onload="welcomeMessage()" class="bg-[#fffafc] font-sans">
 
-    <main></main>
+  <!-- Header -->
+  <header class="main-header shadow-md bg-[#fef6f9]">
+    <!-- Logo -->
+    <div class="logo"></div>
 
-    <footer></footer>
+    <!-- Navigation -->
+    <nav class="flex gap-4">
+      <a class="border rounded px-4 py-2 bg-white hover:bg-pink-100 transition" href="#home-page">Home</a>
+      <a class="border rounded px-4 py-2 bg-white hover:bg-pink-100 transition" href="#our-profile-page">Our Profile</a>
+      <a class="border rounded px-4 py-2 bg-white hover:bg-pink-100 transition" href="#prtofolio-page">Portfolio</a>
+      <a class="border rounded px-4 py-2 bg-white hover:bg-pink-100 transition" href="#message-us-page">Message Us</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="px-4">
+
+    <!-- Home Page -->
+ <section id="home-page" class="min-h-[500px] text-center py-16 bg-[#fffafc]">
+  <div class="max-w-3xl mx-auto px-4">
+    <h2 class="text-4xl font-bold text-[#6d6875] mb-4 tracking-wide" id="welcome-speech">
+      Welcome to Our Website
+    </h2>
+    <p class="text-[#444] text-base leading-relaxed">
+      We are glad to have you here. Explore our services and offerings.
+    </p>
+    <p class="mt-4 text-[#444] text-base leading-relaxed">
+      <span class="font-semibold text-pink-500">Nara Company</span> adalah rumah bagi segala hal yang <span class="italic">aesthetic</span> dan penuh vibes Gen Z. Kami menghadirkan koleksi musik indie yang dreamy, outfit kece yang cocok buat OOTD, buku-buku inspiratif dengan desain minimalis, hingga aksesori lucu yang bikin harimu makin ceria. Kami percaya bahwa estetika bukan sekadar gaya, tapi cara mengekspresikan diri dengan penuh warna dan karakter.
+    </p>
+  </div>
+
+<!-- Decorative pastel shapes with flower images -->
+<div class="mt-10 flex justify-center gap-6 flex-wrap">
+  <div class="w-24 h-24 rounded-full shadow-md hover:scale-105 transition bg-pink-200 bg-cover bg-center" style="background-image: url('https://i.pinimg.com/564x/5b/7d/2d/5b7d2d9f1e3f3e9e6c6a9f3e1c9e8f3e1.jpg');"></div>
+
+  <div class="w-24 h-24 rounded-full shadow-md hover:scale-105 transition bg-purple-200 bg-cover bg-center" style="background-image: url('https://i.pinimg.com/564x/3e/5f/8a/3e5f8a7e8e3e8f3e9e3e8f3e9e3e8f3e.jpg');"></div>
+
+  <div class="w-24 h-24 rounded-full shadow-md hover:scale-105 transition bg-yellow-200 bg-cover bg-center" style="background-image: url('https://i.pinimg.com/564x/6a/7b/9c/6a7b9c8e3e8f3e9e3e8f3e9e3e8f3e9e.jpg');"></div>
+
+  <div class="w-24 h-24 rounded-full shadow-md hover:scale-105 transition bg-blue-200 bg-cover bg-center" style="background-image: url('https://i.pinimg.com/564x/7c/8d/ad/7c8dad8e3e8f3e9e3e8f3e9e3e8f3e9e.jpg');"></div>
+</div>
 
 
-    <script src="js/script.js"></script>
+    <!-- Our Profile Page -->
+<section id="our-profile-page" class="min-h-[500px] text-center py-10 bg-[#fffafc]">
+  <h2 class="text-3xl font-bold text-[#6d6875] mb-6 tracking-wide">Our Profile</h2>
+
+  <p class="text-[#444] max-w-2xl mx-auto leading-relaxed text-base">
+    Nara Company adalah creative house yang menghadirkan berbagai produk dan karya dengan sentuhan <span class="text-pink-500 font-semibold">aesthetic vibes ala Gen Z</span>. Kami percaya bahwa estetika bukan sekadar gaya, tapi cara mengekspresikan diri dengan penuh warna, emosi, dan karakter.
+  </p>
+
+  <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto text-left px-4">
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+      <h3 class="font-semibold text-[#6d6875] mb-2">🌈 Visi Kami</h3>
+      <p class="text-sm text-[#444]">Menjadi brand yang menginspirasi generasi muda untuk mengekspresikan diri melalui produk-produk yang penuh estetika dan makna.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+      <h3 class="font-semibold text-[#6d6875] mb-2">🎯 Misi Kami</h3>
+      <p class="text-sm text-[#444]">Menciptakan karya yang tidak hanya cantik secara visual, tapi juga menyentuh secara emosional—mulai dari musik, fashion, buku, hingga alat tulis.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+      <h3 class="font-semibold text-[#6d6875] mb-2">💡 Nilai Kami</h3>
+      <p class="text-sm text-[#444]">Kreativitas, kejujuran, keberanian berekspresi, dan cinta pada detail adalah fondasi dari setiap produk yang kami buat.</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+      <h3 class="font-semibold text-[#6d6875] mb-2">✨ Gaya Kami</h3>
+      <p class="text-sm text-[#444]">Soft, dreamy, pastel, dan penuh karakter. Kami menciptakan dunia visual yang bikin kamu jatuh cinta sejak pandangan pertama.</p>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Portfolio Page -->
+    <section id="prtofolio-page" class="min-h-[500px] text-center py-10 bg-[#fef6f9]">
+  <h2 class="text-3xl font-bold text-[#6d6875] mb-4">Our Portfolio</h2>
+  <p class="text-[#444] max-w-2xl mx-auto leading-relaxed text-base">
+    Berikut adalah karya-karya terbaik kami yang mencerminkan semangat kreatif dan estetika khas Gen Z. Semua produk kami dirancang untuk menghadirkan vibes yang dreamy, expressive, dan penuh warna.
+  </p>
+
+  <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto text-left px-4">
+    <!-- Item 1 -->
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+      <h3 class="font-semibold text-[#6d6875] mb-2">🎧 Playlist <span class="italic">"Soft Glow"</span></h3>
+      <p class="text-sm text-[#444]">Kumpulan musik lo-fi dan indie yang cocok untuk healing, journaling, atau sekadar chill di sore hari.</p>
+    </div>
+
+    <!-- Item 2 -->
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+      <h3 class="font-semibold text-[#6d6875] mb-2">👗 Outfit Series <span class="italic">"Pastel Bloom"</span></h3>
+      <p class="text-sm text-[#444]">Fashion series dengan warna pastel dan siluet kekinian, cocok buat OOTD yang soft dan stylish.</p>
+    </div>
+
+    <!-- Item 3 -->
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+      <h3 class="font-semibold text-[#6d6875] mb-2">📖 Buku <span class="italic">"Aesthetic Mind"</span></h3>
+      <p class="text-sm text-[#444]">Buku motivasi dengan ilustrasi dreamy dan layout minimalis, cocok untuk kamu yang suka journaling dan refleksi diri.</p>
+    </div>
+
+    <!-- Item 4 -->
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">
+      <h3 class="font-semibold text-[#6d6875] mb-2">🖊️ Stationery Set <span class="italic">"Cloudy Days"</span></h3>
+      <p class="text-sm text-[#444]">Alat tulis lucu dan estetik yang bikin belajar dan kerja jadi lebih fun dan produktif.</p>
+    </div>
+  </div>
+</section>
+
+    <!-- Message Us Page -->
+    <section id="message-us-page" class="min-h-[500px] max-w-lg mx-auto py-10">
+      <header class="text-center mb-6">
+        <h2 class="text-2xl font-bold text-[#6d6875]">Message Us</h2>
+        <p class="text-sm text-[#444]">Have questions or want to work with us? Send us a message and we’ll get back to you.</p>
+      </header>
+
+      <form onsubmit="return validateForm()" class="bg-white p-6 rounded shadow-md">
+        <div class="mb-4">
+          <label class="block mb-2 font-semibold text-[#6d6875]" for="name">Name:</label>
+          <input class="w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-pink-300" type="text" id="name" name="name" />
+        </div>
+
+        <div class="mb-4">
+          <label class="block mb-2 font-semibold text-[#6d6875]" for="email">Email:</label>
+          <input class="w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-pink-300" type="email" id="email" name="email" />
+        </div>
+
+        <div class="mb-4">
+          <label class="block mb-2 font-semibold text-[#6d6875]" for="message">Message:</label>
+          <textarea class="w-full p-2 border rounded focus:outline-none focus:ring-2 focus:ring-pink-300" id="message" name="message" rows="4"></textarea>
+        </div>
+
+        <button class="px-4 py-2 bg-pink-500 text-white rounded hover:bg-pink-600 transition" type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center p-4 bg-[#fef6f9] text-sm text-[#6d6875]">
+    <p>© 2024 Nara Company. All rights reserved.</p>
+  </footer>
+
+  <!-- JS External File Link -->
+  <script src="js/script.js"></script>
 </body>
-</html> 
+</html>

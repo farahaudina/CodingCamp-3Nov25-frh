@@ -1,0 +1,76 @@
+/* Logo bulat dengan efek glow dan hover */
+.logo {
+  height: 75px;
+  width: 75px;
+  background-color: #d4a373; /* soft brown pastel */
+  border-radius: 50%;
+  background-image: url(https://picsum.photos/200);
+  background-size: cover;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Header dengan jarak dan font cantik */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #fef6f9; /* soft pink background */
+  border-bottom: 2px solid #f3d5c0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Tambahan untuk teks header */
+.main-header h1 {
+  font-size: 1.5rem;
+  color: #6d6875;
+  font-weight: 600;
+}
+
+/* Responsive tweak */
+@media (max-width: 768px) {
+  .main-header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+/* Section Our Profile */
+#our-profile-page {
+  background-color: #fffafc;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+/* Judul */
+#our-profile-page h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #6d6875;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.5px;
+}
+
+/* Paragraf isi */
+#our-profile-page p {
+  color: #444;
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 1rem;
+  line-height: 1.7;
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease;
+}
+
+#our-profile-page p:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
